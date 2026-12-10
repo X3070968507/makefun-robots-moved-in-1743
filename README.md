@@ -12,3 +12,9 @@ on every run: no clock, no randomness, no network, standard library only.
 
 > The robots took over so quietly that my vacuum has a name, my fridge has
 > rules, and I now knock before entering my own kitchen.
+
+## Run
+
+```sh
+python3 main.py
+```
